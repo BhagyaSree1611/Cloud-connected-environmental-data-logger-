@@ -1,0 +1,4 @@
+Objective:
+To design and develop an embedded environmental monitoring system that continuously measures temperature and smoke levels, stores important data locally, and uploads the collected information to the cloud for remote monitoring and Excel-based analysis.
+Project Description:
+Developed a Cloud Connected Environmental Data Logger using LPC2148 ARM7, LM35 temperature sensor, and MQ2 smoke sensor. The LPC2148 uses its ADC to acquire sensor readings and I2C communication to store temperature/setpoint data in AT24C256 EEPROM. An ESP-01 Wi-Fi module is interfaced through UART to upload environmental data to ThingSpeak cloud at regular intervals. The collected cloud data can be exported to Excel for reporting and trend analysis. The system also provides local buzzer alerts when abnormal smoke levels are detected and continues local monitoring even when Wi-Fi connectivity is unavailable.
